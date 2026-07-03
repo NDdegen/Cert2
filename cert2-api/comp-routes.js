@@ -1,5 +1,6 @@
 import express from "express";
 import Comp from "./comp-model.js"
+import Emp from "./emp-model.js"
 
 const router = express.Router();
 
@@ -34,8 +35,9 @@ router.put("/companies/:id", async (req, res) => {
 
 router.delete("/companies/:id", async (req, res) => {
     const {id} = req.params;
+    await Emp.deleteMany({ companyId: id });
     await Comp.findByIdAndDelete(id);
-    res.send("Company deleted");
+    res.send("Company and its employees deleted");
 })
 
 export default router;

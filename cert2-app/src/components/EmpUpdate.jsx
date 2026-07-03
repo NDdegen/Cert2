@@ -39,8 +39,7 @@ export default function EmpUpdate({ emp, getEmp }) {
     );
     if (!confirmation) return;
     await axios.put("http://localhost:8844/employees/" + empid, data);
-    getEmp();
-    router.push("/CompDetails/"+data.companyId+"/EmpDetails/"+empid);
+    router.replace("/CompDetails/" + data.companyId + "/EmpDetails/" + empid);
   };
 
   return (

@@ -34,7 +34,7 @@ export default function EmpDetailPage() {
   useEffect(() => {
     getEmp();
     getComp();
-  }, []);
+  }, [empid, compid]);
 
   return (
     <main className={styles.main}>

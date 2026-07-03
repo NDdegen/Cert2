@@ -12,7 +12,8 @@ export default function CompDelete({ comp }) {
       "Vill du verkligen radera " + comp.cname + " från sidan?",
     );
     if (!confirmation) return;
-    await axios.delete("http://localhost:8844/companies/" + comp._id);
+    const response = await axios.delete("http://localhost:8844/companies/" + comp._id);
+    console.log(response.data);
     router.push("/");
   };
 
