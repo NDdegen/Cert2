@@ -1,0 +1,25 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+.list {
+    list-style: none;
+    text-align: center;
+    font-size: 20px;
+}
+
+.compGrid{
+    display: grid;
+    grid-template-rows: repeat(5, auto);
+    grid-auto-flow: column;
+    gap: 0.5rem 6rem;
+}
+
+@media screen and (max-width: 700px){
+    .compGrid{
+        display: flex;
+        flex-direction: column;
+    }
+}

@@ -1,0 +1,30 @@
+.main{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+
+
+.list{
+    text-align: center;
+    list-style: none;
+    font-size: 20px;
+}
+
+.headingAdd{
+    text-align: center;
+}
+
+.empGrid{
+    display: grid;
+    grid-template-rows: repeat(10, auto);
+    grid-auto-flow: column;
+    gap: 0.5rem 4rem;
+}
+
+@media screen and (max-width: 700px){
+    .empGrid{
+        display: flex;
+        flex-direction: column;
+    }
+}
